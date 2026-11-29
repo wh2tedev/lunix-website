@@ -1,0 +1,5 @@
+/* Same values as the app's lunixColors(). */
+:root{--back:#0d1715;--accent:#7fe7d0;--container:#0b5045;--text:#e6e1e6;--muted:#cac4d0;--raised:color-mix(in srgb,var(--accent) 9%,var(--back));--spring:cubic-bezier(.34,1.56,.64,1);color-scheme:dark}
+:root[data-palette=violet]{--back:#15121d;--accent:#d3bbff;--container:#44307a}
+:root[data-palette=coral]{--back:#1b1210;--accent:#ffb4a1;--container:#73342a}
+:root[data-palette=ocean]{--back:#0f151d;--accent:#9fcaff;--container:#16497a}

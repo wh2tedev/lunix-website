@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lunix: Linux on Android without root</title>
+<meta name="description" content="Open source Android app that runs Ubuntu and Debian without root.">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<main>
+
+<section class="hero">
+<div><button class="moon" aria-label="Change moon phase"></button><span class="chip" id="state" aria-live="off"></span></div>
+<div><h1>Lunix</h1><p style="margin:16px auto">Ubuntu and Debian on your ARM64 phone. No root, no ads, no companion apps.</p>
+<div class="row"><a class="btn" href="https://github.com/wh2tedev/lunix/releases">Get Lunix</a><a class="btn tonal" href="https://github.com/wh2tedev/lunix">Source code</a></div>
+<p style="margin:16px auto">Pre-1.0 software. If no release is listed yet, build it from source.</p></div>
+</section>
+<section><h2>What it does</h2><div class="grid"><article class="card"><h3>Real distributions</h3><p>Ubuntu 24.04 LTS and Debian 13 root filesystems with Bash, APT and networking.</p></article><article class="card"><h3>Up to six sessions</h3><p>Run several shells and switch between them. They continue in the background while Android allows it.</p></article><article class="card"><h3>Touch cursor</h3><p>Trackpad-style pointer with click, right click, scroll and drag. Mouse and keyboard support.</p></article><article class="card"><h3>Your keys</h3><p>Optional Ctrl, Esc, Tab, arrows and more, with your order, size and position.</p></article><article class="card"><h3>Backups</h3><p>Export and restore each distribution as an archive.</p></article><article class="card"><h3>Make it yours</h3><p>Color themes, custom cursor image, font size and a welcome message.</p></article></div></section>
+<section><h2>Try the cursor</h2><p>An illustration in your browser. Drag inside the screen or pick a gesture.</p>
+<div class="pad" style="margin-top:16px">root@localhost:~# <output></output><svg class="cursor" viewBox="0 0 13 21" aria-hidden="true"><path d="M0 0v18l4.5-4L8 21l3-1.5L7.5 13H13Z" fill="#fff" stroke="#000"/></svg></div>
+<div class="row" id="controls"><button class="btn tonal" data-gesture="move">Move</button><button class="btn tonal" data-gesture="click">Click</button><button class="btn tonal" data-gesture="double">Double click</button><button class="btn tonal" data-gesture="right">Right click</button><button class="btn tonal" data-gesture="scroll">Scroll</button><button class="btn tonal" data-gesture="drag">Drag</button></div></section>
+<section><h2>Screenshots</h2><p>Captured on a real phone with an earlier version, so some screens have since changed.</p><div class="shots"><img src="assets/screenshots/home.jpg" alt="Home screen" loading="lazy"><img src="assets/screenshots/terminal.jpg" alt="Terminal" loading="lazy"><img src="assets/screenshots/settings.jpg" alt="Settings" loading="lazy"><img src="assets/screenshots/landscape.jpg" alt="Landscape home screen" loading="lazy"></div></section>
+<section><h2>How it works</h2><p>Lunix uses PRoot to give Linux programs their own filesystem view without root. It is not a virtual machine: programs run on your Android kernel.</p><div class="grid"><article class="card"><h3>Verified downloads</h3><p>Ubuntu is checked against its GPG-signed checksum at build time; Debian is pinned to a commit and SHA-256.</p></article><article class="card"><h3>Modern Android</h3><p>PRoot and its loader run from the app’s native library folder.</p></article><article class="card"><h3>Terminal</h3><p>Termux terminal libraries, bundled in the app. The Termux app is not needed.</p></article></div></section>
+</main>
+</body>
+</html>
